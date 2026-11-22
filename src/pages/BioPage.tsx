@@ -129,6 +129,7 @@ export default function BioPage() {
             </nav>
           )}
 
+          <p className="mt-6 text-center text-sm text-white/75">D’autres liens bientôt disponibles.</p>
           <footer className="mt-6 text-center">
             <Button as="link" to="/" variant="ghost" size="sm" className={`min-h-11 ${focusClasses}`}>
               Accueil d’Origines Media

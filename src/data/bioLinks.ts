@@ -14,6 +14,13 @@ interface BioLink {
 // renseigner l'URL HTTPS complète dans href et le texte du bouton dans label.
 export const bioLinks: BioLink[] = [
   {
+    id: 'soutenir-ramatou',
+    title: 'Soutenir Ramatou',
+    description: 'Sa famille a lancé une cagnotte de soutien sur Leetchi.',
+    label: 'Voir la cagnotte sur Leetchi',
+    href: 'https://www.leetchi.com/fr/c/soutien-a-ramatou-victime-de-lattaque-du-23-octobre-2026-2713992983',
+  },
+  {
     id: 'lettre',
     title: 'La Lettre du dimanche',
     description: 'Chaque dimanche, une réflexion et des recommandations dans votre boîte mail.',
