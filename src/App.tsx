@@ -87,6 +87,7 @@ const ProposerRecoPage = lazyRetry(() => import('./pages/ProposerRecoPage'));
 const BoutiquePage = lazyRetry(() => import('./pages/BoutiquePage'));
 const EnsemblePage = lazyRetry(() => import('./pages/EnsemblePage'));
 const NewsletterPage = lazyRetry(() => import('./pages/NewsletterPage'));
+const BioPage = lazyRetry(() => import('./pages/BioPage'));
 const LettreDuDimanchePage = lazyRetry(() => import('./pages/LettreDuDimanchePage'));
 const JoinPartnerPage = lazyRetry(() => import('./pages/JoinPartnerPage'));
 const GuidesPage = lazyRetry(() => import('./pages/GuidesPage'));
@@ -198,6 +199,7 @@ function App() {
         <Route path="/partenariats" element={<PartnershipsPage />} />
         <Route path="/rejoindre" element={<JoinPage />} />
         <Route path="/newsletter" element={<NewsletterPage />} />
+        <Route path="/bio" element={<BioPage />} />
         <Route path="/lettre-du-dimanche" element={<LettreDuDimanchePage />} />
         <Route path="/join-partner" element={<JoinPartnerPage />} />
         <Route path="/racontez-votre-histoire" element={<Navigate to="/ecrire-mon-histoire" replace />} />

@@ -29,7 +29,8 @@ function getCookie(name: string): string | null {
 
 function isSuppressedPath() {
   if (typeof window === 'undefined') return true;
-  return SUPPRESSED_PATHS.some((path) => window.location.pathname.startsWith(path));
+  const pathname = window.location.pathname;
+  return /^\/bio\/?$/i.test(pathname) || SUPPRESSED_PATHS.some((path) => pathname.startsWith(path));
 }
 
 export default function ExitIntentPopup() {
