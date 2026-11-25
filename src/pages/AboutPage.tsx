@@ -92,8 +92,8 @@ const team = [
     color: "#D64C90",
   },
   {
-    name: "Inès",
-    role: "Directrice de casting",
+    name: "Inès Hafidi",
+    role: "Journaliste",
     color: "#E67839",
   },
   {
