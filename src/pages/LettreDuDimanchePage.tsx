@@ -69,7 +69,7 @@ export default function LettreDuDimanchePage() {
               </div>
               <div className={s.heroSubscribe}>
                 <span className={s.subscribeLabel}>Recevoir la lettre chaque dimanche</span>
-                <EmailCapture />
+                <EmailCapture source="newsletter" />
                 <span className={s.subscribeNote}>Gratuit, sans spam. D&eacute;sabonnement en 1 clic.</span>
               </div>
             </div>
@@ -141,7 +141,7 @@ export default function LettreDuDimanchePage() {
                 Rejoignez les milliers de lecteurs qui commencent leur semaine avec nous.
               </p>
               <div className={s.bottomCtaCapture}>
-                <EmailCapture />
+                <EmailCapture source="newsletter" />
               </div>
             </div>
           </div>
